@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  transition: background 0.3s ease;
+}
+
+/* Scroll smoothing */
+html {
+  scroll-behavior: smooth;
+}
+
+.weather-background {
+  pointer-events: none;
+}
+
+.weather-cloud {
+  position: absolute;
+  width: 150px;
+  height: 50px;
+  background: #fff;
+  border-radius: 50px;
+  opacity: 0.8;
+  filter: blur(8px);
+  animation: cloudMove linear infinite;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+.weather-cloud::after,
+.weather-cloud::before {
+  content: '';
+  position: absolute;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.weather-cloud::after {
+  width: 70px;
+  height: 70px;
+  top: -35px;
+  left: 20px;
+}
+
+.weather-cloud::before {
+  width: 90px;
+  height: 90px;
+  top: -45px;
+  right: 20px;
+}
+
+@keyframes cloudMove {
+  from {
+    transform: translateX(-300px);
+  }
+  to {
+    transform: translateX(120vw);
+  }
+}
+
+/* RAIN */
+
+.rain-drop {
+  position: absolute;
+  top: -20px;
+  width: 2px;
+  background: rgba(255,255,255,0.7);
+  animation: rainFall linear infinite;
+}
+
+@keyframes rainFall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+/* SNOW */
+
+.snow-flake {
+  position: absolute;
+  top: -20px;
+  background: white;
+  border-radius: 50%;
+  animation: snowFall linear infinite;
+}
+
+@keyframes snowFall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+/* LIGHTNING */
+
+.lightning {
+  position: absolute;
+  inset: 0;
+  background: white;
+  opacity: 0;
+  animation: lightningFlash 7s infinite;
+}
+
+@keyframes lightningFlash {
+  0%,97%,100% { opacity:0 }
+  98% { opacity:0.8 }
+  99% { opacity:0 }
+}
+
+
+
+/* SUN */
+
+.sun {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle,#ffeb3b,#ff9800);
+  border-radius: 50%;
+  box-shadow: 0 0 40px #ffeb3b;
+}
+
+/* MOON */
+.moon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 70px;
+  height: 70px;
+  background: radial-gradient(circle, #f1f5f9, #94a3b8);
+  border-radius: 50%;
+  box-shadow: 0 0 30px #f1f5f9;
+}
+
+/* STARS */
+.stars-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.5); }
+}

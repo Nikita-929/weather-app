@@ -1,0 +1,167 @@
+/**
+ * Weather theme configuration based on weather conditions
+ * High contrast color palette: #091413, #285A48, #408A71, #B0E4CC
+ */
+
+const weatherThemes = {
+  Clear: {
+    textColor: '#091413',
+    cardBg: 'rgba(255, 255, 255, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#fff9c4,#ffd54f,#ffb300)',
+    bodyText: '#4e342e',
+    buttonText: '#FFFFFF',
+    dropdownBg: 'rgba(255, 255, 255, 0.95)',
+    toggleBg: 'rgba(255, 255, 255, 0.6)',
+  },
+  Clouds: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#e0e0e0,#bdbdbd,#9e9e9e)',
+    bodyText: '#212121',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Rain: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#b0bec5,#78909c,#546e7a)',
+    bodyText: '#102027',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Drizzle: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#b0bec5,#78909c,#546e7a)',
+    bodyText: '#102027',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Thunderstorm: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.85)',
+    bodyBg: 'linear-gradient(180deg,#0d1b2a,#1b263b,#415a77)',
+    bodyText: '#e0e1dd',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Snow: {
+    textColor: '#091413',
+    cardBg: 'rgba(255, 255, 255, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#ffffff,#f1f5f9,#e3f2fd)',
+    bodyText: '#1e293b',
+    buttonText: '#FFFFFF',
+    dropdownBg: 'rgba(255, 255, 255, 0.95)',
+    toggleBg: 'rgba(255, 255, 255, 0.6)',
+  },
+  Mist: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#eceff1,#cfd8dc,#b0bec5)',
+    bodyText: '#37474f',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Smoke: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#eceff1,#cfd8dc,#b0bec5)',
+    bodyText: '#37474f',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Haze: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#eceff1,#cfd8dc,#b0bec5)',
+    bodyText: '#37474f',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Dust: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#eceff1,#cfd8dc,#b0bec5)',
+    bodyText: '#37474f',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Fog: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#eceff1,#cfd8dc,#b0bec5)',
+    bodyText: '#37474f',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Sand: {
+    textColor: '#091413',
+    cardBg: 'rgba(255, 255, 255, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#ffffff,#f1f5f9,#e3f2fd)',
+    bodyText: '#1e293b',
+    buttonText: '#FFFFFF',
+    dropdownBg: 'rgba(255, 255, 255, 0.95)',
+    toggleBg: 'rgba(255, 255, 255, 0.6)',
+  },
+  Ash: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#eceff1,#cfd8dc,#b0bec5)',
+    bodyText: '#37474f',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Squall: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#eceff1,#cfd8dc,#b0bec5)',
+    bodyText: '#37474f',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+  Tornado: {
+    textColor: '#B0E4CC',
+    cardBg: 'rgba(9, 20, 19, 0.75)',
+    bodyBg: 'linear-gradient(180deg,#eceff1,#cfd8dc,#b0bec5)',
+    bodyText: '#37474f',
+    buttonText: '#091413',
+    dropdownBg: 'rgba(9, 20, 19, 0.95)',
+    toggleBg: 'rgba(40, 90, 72, 0.5)',
+  },
+}
+
+export const getTheme = (weatherMain) => {
+  return weatherThemes[weatherMain] || weatherThemes.Clouds
+}
+
+export const getWeatherIcon = (main) => {
+  const iconMap = {
+    Clear: '☀️',
+    Clouds: '☁️',
+    Rain: '🌧️',
+    Drizzle: '🌦️',
+    Thunderstorm: '⛈️',
+    Snow: '❄️',
+    Mist: '🌫️',
+    Smoke: '💨',
+    Haze: '🌫️',
+    Dust: '🌪️',
+    Fog: '🌫️',
+    Sand: '🏜️',
+    Ash: '🌋',
+    Squall: '💨',
+    Tornado: '🌪️',
+  }
+  return iconMap[main] || '🌤️'
+}
