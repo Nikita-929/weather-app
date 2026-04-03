@@ -15,7 +15,7 @@ The Smart Weather Dashboard serves as a comprehensive tool for users to:
 ## ✨ Key Features
 
 - **Real-time Weather Data**: Fetches current temperature, humidity, wind speed, pressure, and visibility using the OpenWeather API.
-- **7-Day Forecast**: Displays a week-long outlook with daily minimum and maximum temperatures and weather condition icons.
+- **5-Day Forecast**: Displays a five-day outlook with daily minimum and maximum temperatures and weather condition icons.
 - **Interactive Map**: Integrates Leaflet maps to visualize the city's location, allowing users to explore the area and fetch weather data by clicking on the map.
 - **Geolocation Support**: Automatically detects and displays weather for the user's current location upon request.
 - **Dynamic Theming**: The UI background and theme colors automatically adjust based on the current weather condition (e.g., Clear, Rain, Snow, Clouds).

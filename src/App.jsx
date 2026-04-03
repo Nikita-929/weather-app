@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { weatherApi } from './services/weatherApi'
 import SearchBar from './components/SearchBar'
 import WeatherCard from './components/WeatherCard'
